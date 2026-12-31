@@ -50,7 +50,7 @@ jobs:
         with:
           go-version-file: go.mod
       - name: Search diagnostics
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
   test-status:
     name: Test status
     runs-on: ubuntu-latest
